@@ -1164,52 +1164,6 @@
     "is_new": false
   },
   {
-    "title": "Adventsfest mit Samichlaus",
-    "start": "2026-12-05T05:12+01:00",
-    "end": null,
-    "location": "Zentrum ELCH CeCe-Areal",
-    "source": "Zentrum ELCH",
-    "center": "ELCH CeCe-Areal",
-    "url": "https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/adventsfest-cece",
-    "tags": [
-      "anmeldung",
-      "familie",
-      "gratis",
-      "kreativ"
-    ],
-    "flags": {
-      "anmeldung": true,
-      "gratis": true
-    },
-    "kind": "dated",
-    "schedule_text": "05.12.2026",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Kleiderausverkauf Secondhandshop",
-    "start": "2026-12-05T05:12+01:00",
-    "end": null,
-    "location": "Zentrum ELCH Regensbergstrasse",
-    "source": "Zentrum ELCH",
-    "center": "ELCH Regensbergstrasse",
-    "url": "https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kleiderausverkauf-secondhandshop",
-    "tags": [
-      "anmeldung",
-      "bewegung",
-      "familie",
-      "kosten"
-    ],
-    "flags": {
-      "anmeldung": true,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "05.12.2026",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "AtoZ English",
     "start": "2026-12-05T08:45+01:00",
     "end": "2026-12-05T12:45+01:00",
@@ -4160,7 +4114,7 @@
     "kind": "dated",
     "schedule_text": "",
     "description": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "title": "Femmes-Tisch in russischer Sprache",
@@ -4765,6 +4719,31 @@
     "schedule_text": "",
     "description": "",
     "is_new": false
+  },
+  {
+    "title": "Familien-Yoga",
+    "start": "2027-02-28T10:00+01:00",
+    "end": "2027-02-28T11:00+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/328/familien-yoga/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "bewegung",
+      "eltern",
+      "familie",
+      "kosten"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
   },
   {
     "title": "PEKiP® für dich und dein Kind (Start im Frühling)",
