@@ -1221,50 +1221,6 @@
     "is_new": false
   },
   {
-    "title": "Min­i­Move Kap­peli",
-    "start": "2026-12-06T14:30+01:00",
-    "end": "2026-12-06T17:00+01:00",
-    "location": "Schule Kappeli Primar, Badenerstrasse 618, 8048 Zürich, Schweiz",
-    "source": "IdéeSport",
-    "center": "MiniMove Kappeli",
-    "url": "https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli",
-    "tags": [
-      "bewegung",
-      "gratis",
-      "outdoor"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": true
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Min­i­Move Schlieren",
-    "start": "2026-12-06T14:30+01:00",
-    "end": "2026-12-06T17:00+01:00",
-    "location": "Schule Reitmen, Badenerstrasse 82, Schlieren, Schweiz",
-    "source": "IdéeSport",
-    "center": "MiniMove Schlieren",
-    "url": "https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren",
-    "tags": [
-      "bewegung",
-      "gratis",
-      "outdoor"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": true
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Little Artists Atelier",
     "start": "2026-12-07T07:12+01:00",
     "end": null,
@@ -4743,7 +4699,7 @@
     "kind": "dated",
     "schedule_text": "",
     "description": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "title": "PEKiP® für dich und dein Kind (Start im Frühling)",
@@ -7672,7 +7628,7 @@
       "gratis": false
     },
     "kind": "recurring",
-    "schedule_text": "Mo, 9.30–11.30 Uhr",
+    "schedule_text": "Mo, 9.30–10.20 Uhr | 10.40–11.30 Uhr",
     "description": "",
     "is_new": false
   },
