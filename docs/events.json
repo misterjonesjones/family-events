@@ -2201,24 +2201,6 @@
     "is_new": false
   },
   {
-    "title": "Schenk mir eine Geschichte Portugiesisch",
-    "start": "2026-12-16T15:30+01:00",
-    "end": "2026-12-16T17:00+01:00",
-    "location": "Karussell Familienzentrum Region Baden",
-    "source": "Karussell Baden",
-    "center": "Karussell Baden",
-    "url": "https://www.karussell-baden.ch/angebote/jahresprogramm/",
-    "tags": [],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Krabbelgruppe \"Karussell\"",
     "start": "2026-12-17T09:00+01:00",
     "end": "2026-12-17T11:00+01:00",
@@ -2550,8 +2532,8 @@
   },
   {
     "title": "Madame Frigo Altstetten",
-    "start": "2026-12-21T00:00+01:00",
-    "end": "2026-12-21T23:00+01:00",
+    "start": "2026-12-22T00:00+01:00",
+    "end": "2026-12-22T23:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2568,8 +2550,8 @@
   },
   {
     "title": "GZ-Betriebsferien",
-    "start": "2026-12-21T09:00+01:00",
-    "end": "2026-12-21T18:00+01:00",
+    "start": "2026-12-22T09:00+01:00",
+    "end": "2026-12-22T18:00+01:00",
     "location": "GZ Bachwiesen",
     "source": "GZ Zürich",
     "center": "GZ Bachwiesen",
@@ -2586,8 +2568,8 @@
   },
   {
     "title": "selbstständige Werkstattnutzung-SWN",
-    "start": "2026-12-21T09:00+01:00",
-    "end": "2026-12-21T22:00+01:00",
+    "start": "2026-12-22T09:00+01:00",
+    "end": "2026-12-22T22:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2603,69 +2585,6 @@
     "schedule_text": "",
     "description": "",
     "is_new": true
-  },
-  {
-    "title": "Stress-und Spannung mit TRE® lösen",
-    "start": "2026-12-21T14:00+01:00",
-    "end": "2026-12-21T15:00+01:00",
-    "location": "GZ Heuried",
-    "source": "GZ Zürich",
-    "center": "GZ Heuried",
-    "url": "https://gz-zh.ch/gz-heuried/programm/",
-    "tags": [
-      "bewegung"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Schwangerschaftsyoga",
-    "start": "2026-12-21T18:30+01:00",
-    "end": "2026-12-21T19:45+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [
-      "bewegung",
-      "eltern"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Rückbildung nach Pilates & Yoga",
-    "start": "2026-12-21T20:00+01:00",
-    "end": "2026-12-21T21:15+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [
-      "baby",
-      "bewegung",
-      "eltern"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
   },
   {
     "title": "Krimi- und Romanbibliothek",
@@ -3818,6 +3737,29 @@
     "is_new": false
   },
   {
+    "title": "Schenk mir eine Geschichte Polnisch",
+    "start": "2027-01-04T14:00+01:00",
+    "end": "2027-01-04T15:30+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/338/schenk-mir-eine-geschichte-polnisch/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "eltern",
+      "familie"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
+  },
+  {
     "title": "Schenk mir eine Geschichte Spanisch",
     "start": "2027-01-04T14:00+01:00",
     "end": "2027-01-04T15:30+01:00",
@@ -4792,6 +4734,26 @@
     "is_new": false
   },
   {
+    "title": "Schritt für Schritt #37: Foodsave",
+    "start": "2027-01-15T18:30+01:00",
+    "end": "2027-01-15T20:00+01:00",
+    "location": "GZ Bachwiesen",
+    "source": "GZ Zürich",
+    "center": "GZ Bachwiesen",
+    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
+    "tags": [
+      "kosten"
+    ],
+    "flags": {
+      "anmeldung": false,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": false
+  },
+  {
     "title": "Kafi Plus Kasperli-Theater im Januar",
     "start": "2027-01-16T16:01+01:00",
     "end": null,
@@ -4832,6 +4794,24 @@
     },
     "kind": "dated",
     "schedule_text": "16.01.2027",
+    "description": "",
+    "is_new": false
+  },
+  {
+    "title": "Kinderkonzert Kunterwunderbunt",
+    "start": "2027-01-17T11:00+01:00",
+    "end": "2027-01-17T12:00+01:00",
+    "location": "GZ Bachwiesen",
+    "source": "GZ Zürich",
+    "center": "GZ Bachwiesen",
+    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
+    "tags": [],
+    "flags": {
+      "anmeldung": false,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
     "description": "",
     "is_new": false
   },
