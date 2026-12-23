@@ -238,24 +238,6 @@
     "is_new": false
   },
   {
-    "title": "Aerobic für Frauen",
-    "start": "2026-12-01T18:00+01:00",
-    "end": "2026-12-01T19:00+01:00",
-    "location": "Karussell Familienzentrum Region Baden",
-    "source": "Karussell Baden",
-    "center": "Karussell Baden",
-    "url": "https://www.karussell-baden.ch/angebote/jahresprogramm/",
-    "tags": [],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Frauen-Deutschkurs mit Kinderbetreuung",
     "start": "2026-12-02T08:20+01:00",
     "end": "2026-12-02T09:50+01:00",
@@ -1128,24 +1110,6 @@
     "tags": [
       "baby"
     ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Aerobic Kids",
-    "start": "2026-12-08T17:30+01:00",
-    "end": "2026-12-08T18:30+01:00",
-    "location": "Karussell Familienzentrum Region Baden",
-    "source": "Karussell Baden",
-    "center": "Karussell Baden",
-    "url": "https://www.karussell-baden.ch/angebote/jahresprogramm/",
-    "tags": [],
     "flags": {
       "anmeldung": false,
       "gratis": false
@@ -2053,24 +2017,6 @@
     "is_new": false
   },
   {
-    "title": "Aerobic für Frauen",
-    "start": "2026-12-15T18:00+01:00",
-    "end": "2026-12-15T19:00+01:00",
-    "location": "Karussell Familienzentrum Region Baden",
-    "source": "Karussell Baden",
-    "center": "Karussell Baden",
-    "url": "https://www.karussell-baden.ch/angebote/jahresprogramm/",
-    "tags": [],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Frauen-Deutschkurs mit Kinderbetreuung",
     "start": "2026-12-16T08:20+01:00",
     "end": "2026-12-16T09:50+01:00",
@@ -2532,8 +2478,8 @@
   },
   {
     "title": "Madame Frigo Altstetten",
-    "start": "2026-12-22T00:00+01:00",
-    "end": "2026-12-22T23:00+01:00",
+    "start": "2026-12-23T00:00+01:00",
+    "end": "2026-12-23T23:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2550,8 +2496,8 @@
   },
   {
     "title": "GZ-Betriebsferien",
-    "start": "2026-12-22T09:00+01:00",
-    "end": "2026-12-22T18:00+01:00",
+    "start": "2026-12-23T09:00+01:00",
+    "end": "2026-12-23T18:00+01:00",
     "location": "GZ Bachwiesen",
     "source": "GZ Zürich",
     "center": "GZ Bachwiesen",
@@ -2568,8 +2514,8 @@
   },
   {
     "title": "selbstständige Werkstattnutzung-SWN",
-    "start": "2026-12-22T09:00+01:00",
-    "end": "2026-12-22T22:00+01:00",
+    "start": "2026-12-23T09:00+01:00",
+    "end": "2026-12-23T22:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2588,8 +2534,8 @@
   },
   {
     "title": "Krimi- und Romanbibliothek",
-    "start": "2026-12-22T14:00+01:00",
-    "end": "2026-12-22T17:00+01:00",
+    "start": "2026-12-23T14:00+01:00",
+    "end": "2026-12-23T17:00+01:00",
     "location": "GZ Heuried",
     "source": "GZ Zürich",
     "center": "GZ Heuried",
@@ -2604,7 +2550,7 @@
     "kind": "dated",
     "schedule_text": "",
     "description": "",
-    "is_new": false
+    "is_new": true
   },
   {
     "title": "Mütter- und Väterberatung",
@@ -3757,7 +3703,7 @@
     "kind": "dated",
     "schedule_text": "",
     "description": "",
-    "is_new": true
+    "is_new": false
   },
   {
     "title": "Schenk mir eine Geschichte Spanisch",
@@ -4312,6 +4258,29 @@
     "is_new": false
   },
   {
+    "title": "Mehr Beziehung, weniger Stress",
+    "start": "2027-01-04T19:30+01:00",
+    "end": "2027-01-04T21:30+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/258/mehr-beziehung-weniger-stress/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "eltern",
+      "familie"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
+  },
+  {
     "title": "Zu laut, zu wild, zu viel!",
     "start": "2027-01-04T19:30+01:00",
     "end": "2027-01-04T21:30+01:00",
@@ -4320,6 +4289,7 @@
     "center": "Karussell Baden",
     "url": "https://www.karussell-baden.ch/angebote/event/337/zu-laut-zu-wild-zu-viel/",
     "tags": [
+      "anmeldung",
       "baby",
       "bewegung",
       "eltern",
@@ -4327,7 +4297,7 @@
       "kosten"
     ],
     "flags": {
-      "anmeldung": false,
+      "anmeldung": true,
       "gratis": false
     },
     "kind": "dated",
@@ -4481,24 +4451,6 @@
     },
     "kind": "dated",
     "schedule_text": "17.00–21 Uhr",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Gemeinsam Freizeit (er)leben",
-    "start": "2027-01-10T11:00+01:00",
-    "end": "2027-01-10T13:00+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
     "description": "",
     "is_new": false
   },
@@ -4794,24 +4746,6 @@
     },
     "kind": "dated",
     "schedule_text": "16.01.2027",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Kinderkonzert Kunterwunderbunt",
-    "start": "2027-01-17T11:00+01:00",
-    "end": "2027-01-17T12:00+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
     "description": "",
     "is_new": false
   },
