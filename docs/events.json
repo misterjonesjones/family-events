@@ -2498,13 +2498,15 @@
   },
   {
     "title": "Madame Frigo Altstetten",
-    "start": "2026-12-24T00:00+01:00",
-    "end": "2026-12-24T23:00+01:00",
+    "start": "2026-12-25T00:00+01:00",
+    "end": "2026-12-25T23:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
     "url": "https://gz-zh.ch/gz-loogarten/programm/",
-    "tags": [],
+    "tags": [
+      "kosten"
+    ],
     "flags": {
       "anmeldung": false,
       "gratis": false
@@ -2516,13 +2518,15 @@
   },
   {
     "title": "GZ-Betriebsferien",
-    "start": "2026-12-24T09:00+01:00",
-    "end": "2026-12-24T18:00+01:00",
+    "start": "2026-12-25T09:00+01:00",
+    "end": "2026-12-25T18:00+01:00",
     "location": "GZ Bachwiesen",
     "source": "GZ Zürich",
     "center": "GZ Bachwiesen",
     "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [],
+    "tags": [
+      "kosten"
+    ],
     "flags": {
       "anmeldung": false,
       "gratis": false
@@ -2533,9 +2537,30 @@
     "is_new": true
   },
   {
+    "title": "Krimi- und Romanbibliothek",
+    "start": "2026-12-25T14:00+01:00",
+    "end": "2026-12-25T17:00+01:00",
+    "location": "GZ Heuried",
+    "source": "GZ Zürich",
+    "center": "GZ Heuried",
+    "url": "https://gz-zh.ch/gz-heuried/programm/",
+    "tags": [
+      "eltern",
+      "kosten"
+    ],
+    "flags": {
+      "anmeldung": false,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": false
+  },
+  {
     "title": "selbstständige Werkstattnutzung-SWN",
-    "start": "2026-12-24T09:00+01:00",
-    "end": "2026-12-24T22:00+01:00",
+    "start": "2026-12-27T09:00+01:00",
+    "end": "2026-12-27T22:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2554,35 +2579,14 @@
   },
   {
     "title": "Kindertanzen 1. Kindergarten",
-    "start": "2026-12-24T15:00+01:00",
-    "end": "2026-12-24T15:50+01:00",
+    "start": "2026-12-31T15:00+01:00",
+    "end": "2026-12-31T15:50+01:00",
     "location": "GZ Heuried",
     "source": "GZ Zürich",
     "center": "GZ Heuried",
     "url": "https://gz-zh.ch/gz-heuried/programm/",
     "tags": [
       "bewegung"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Krimi- und Romanbibliothek",
-    "start": "2026-12-25T14:00+01:00",
-    "end": "2026-12-25T17:00+01:00",
-    "location": "GZ Heuried",
-    "source": "GZ Zürich",
-    "center": "GZ Heuried",
-    "url": "https://gz-zh.ch/gz-heuried/programm/",
-    "tags": [
-      "eltern",
-      "kosten"
     ],
     "flags": {
       "anmeldung": false,
