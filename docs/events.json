@@ -2498,8 +2498,8 @@
   },
   {
     "title": "Madame Frigo Altstetten",
-    "start": "2026-12-30T00:00+01:00",
-    "end": "2026-12-30T23:00+01:00",
+    "start": "2026-12-31T00:00+01:00",
+    "end": "2026-12-31T23:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
@@ -2516,8 +2516,8 @@
   },
   {
     "title": "GZ-Betriebsferien",
-    "start": "2026-12-30T09:00+01:00",
-    "end": "2026-12-30T18:00+01:00",
+    "start": "2026-12-31T09:00+01:00",
+    "end": "2026-12-31T18:00+01:00",
     "location": "GZ Bachwiesen",
     "source": "GZ Zürich",
     "center": "GZ Bachwiesen",
@@ -2534,34 +2534,14 @@
   },
   {
     "title": "selbstständige Werkstattnutzung-SWN",
-    "start": "2026-12-30T09:00+01:00",
-    "end": "2026-12-30T22:00+01:00",
+    "start": "2026-12-31T09:00+01:00",
+    "end": "2026-12-31T22:00+01:00",
     "location": "GZ Loogarten",
     "source": "GZ Zürich",
     "center": "GZ Loogarten",
     "url": "https://gz-zh.ch/gz-loogarten/programm/",
     "tags": [
       "kreativ"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": true
-  },
-  {
-    "title": "Krimi- und Romanbibliothek",
-    "start": "2026-12-30T14:00+01:00",
-    "end": "2026-12-30T17:00+01:00",
-    "location": "GZ Heuried",
-    "source": "GZ Zürich",
-    "center": "GZ Heuried",
-    "url": "https://gz-zh.ch/gz-heuried/programm/",
-    "tags": [
-      "eltern"
     ],
     "flags": {
       "anmeldung": false,
@@ -2922,6 +2902,32 @@
     "is_new": false
   },
   {
+    "title": "Muttertags-Basteln",
+    "start": "2027-01-04T09:00+01:00",
+    "end": "2027-01-04T11:00+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/139/muttertags-basteln/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "bewegung",
+      "eltern",
+      "familie",
+      "kosten",
+      "kreativ"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
+  },
+  {
     "title": "Plauderbrunch für Alleinerziehende",
     "start": "2027-01-04T09:00+01:00",
     "end": "2027-01-04T11:00+01:00",
@@ -3280,12 +3286,36 @@
     "center": "Karussell Baden",
     "url": "https://www.karussell-baden.ch/angebote/event/336/theater-karussell-licht-schatten/",
     "tags": [
-      "anmeldung",
       "baby",
       "bewegung",
       "eltern",
       "familie",
       "kosten"
+    ],
+    "flags": {
+      "anmeldung": false,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": false
+  },
+  {
+    "title": "Vatertags-Basteln",
+    "start": "2027-01-04T09:30+01:00",
+    "end": "2027-01-04T11:00+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/140/vatertags-basteln/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "eltern",
+      "familie",
+      "kosten",
+      "kreativ"
     ],
     "flags": {
       "anmeldung": true,
@@ -3294,7 +3324,32 @@
     "kind": "dated",
     "schedule_text": "",
     "description": "",
-    "is_new": false
+    "is_new": true
+  },
+  {
+    "title": "Wutkissen bemalen zum «No Hitting Day»",
+    "start": "2027-01-04T09:30+01:00",
+    "end": "2027-01-04T11:00+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/340/wutkissen-bemalen-zum-no-hitting-day/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "eltern",
+      "familie",
+      "kosten",
+      "kreativ"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
   },
   {
     "title": "Zwillingseltern-Treff",
@@ -3353,7 +3408,6 @@
     "center": "Karussell Baden",
     "url": "https://www.karussell-baden.ch/angebote/event/281/eltern-kind-bewegung-tanz/",
     "tags": [
-      "anmeldung",
       "baby",
       "bewegung",
       "eltern",
@@ -3361,7 +3415,7 @@
       "kosten"
     ],
     "flags": {
-      "anmeldung": true,
+      "anmeldung": false,
       "gratis": false
     },
     "kind": "dated",
@@ -3444,6 +3498,28 @@
     "schedule_text": "",
     "description": "",
     "is_new": false
+  },
+  {
+    "title": "Tag des offenen Karussells",
+    "start": "2027-01-04T11:00+01:00",
+    "end": "2027-01-04T16:00+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/342/tag-des-offenen-karussells/",
+    "tags": [
+      "baby",
+      "eltern",
+      "familie"
+    ],
+    "flags": {
+      "anmeldung": false,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
   },
   {
     "title": "Rückbildungs-Pilates – mit Babybetreuung",
@@ -3783,6 +3859,30 @@
     "is_new": false
   },
   {
+    "title": "AquaPlay-Nachmittag",
+    "start": "2027-01-04T15:00+01:00",
+    "end": "2027-01-04T16:45+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/160/aquaplay-nachmittag/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "eltern",
+      "familie",
+      "kleinkind"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
+  },
+  {
     "title": "Briobahn-Nachmittag",
     "start": "2027-01-04T15:00+01:00",
     "end": "2027-01-04T17:00+01:00",
@@ -3905,6 +4005,31 @@
     "schedule_text": "",
     "description": "",
     "is_new": false
+  },
+  {
+    "title": "Spielen mit Wasser \"Götsche & Pflotsche\"",
+    "start": "2027-01-04T15:00+01:00",
+    "end": "2027-01-04T16:45+01:00",
+    "location": "Karussell Familienzentrum Region Baden",
+    "source": "Karussell Baden",
+    "center": "Karussell Baden",
+    "url": "https://www.karussell-baden.ch/angebote/event/300/spielen-mit-wasser-goetsche-pflotsche/",
+    "tags": [
+      "anmeldung",
+      "baby",
+      "bewegung",
+      "eltern",
+      "familie",
+      "kleinkind"
+    ],
+    "flags": {
+      "anmeldung": true,
+      "gratis": false
+    },
+    "kind": "dated",
+    "schedule_text": "",
+    "description": "",
+    "is_new": true
   },
   {
     "title": "Treffpunktcafé",
@@ -4552,26 +4677,6 @@
     "is_new": false
   },
   {
-    "title": "WERKFUNKE – Offenes Kreativatelier",
-    "start": "2027-01-13T14:30+01:00",
-    "end": "2027-01-13T17:00+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [
-      "kreativ"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Kafi Plus Geschichtenzeit",
     "start": "2027-01-13T16:00+01:00",
     "end": "2027-01-13T16:30+01:00",
@@ -4621,28 +4726,6 @@
     "is_new": false
   },
   {
-    "title": "Hormonyoga",
-    "start": "2027-01-15T10:30+01:00",
-    "end": "2027-01-15T11:30+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [
-      "bewegung",
-      "eltern",
-      "kosten"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
-    "description": "",
-    "is_new": false
-  },
-  {
     "title": "Kinderbetreuung am Abend am 15. Januar 2027",
     "start": "2027-01-15T15:01+01:00",
     "end": null,
@@ -4662,26 +4745,6 @@
     },
     "kind": "dated",
     "schedule_text": "15.01.2027",
-    "description": "",
-    "is_new": false
-  },
-  {
-    "title": "Schritt für Schritt #37: Foodsave",
-    "start": "2027-01-15T18:30+01:00",
-    "end": "2027-01-15T20:00+01:00",
-    "location": "GZ Bachwiesen",
-    "source": "GZ Zürich",
-    "center": "GZ Bachwiesen",
-    "url": "https://gz-zh.ch/gz-bachwiesen/programm/",
-    "tags": [
-      "kosten"
-    ],
-    "flags": {
-      "anmeldung": false,
-      "gratis": false
-    },
-    "kind": "dated",
-    "schedule_text": "",
     "description": "",
     "is_new": false
   },
