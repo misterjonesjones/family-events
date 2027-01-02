@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8da029eef1e518d17e9b6b0ac144ae32abddab30@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20240222T093000
 DTEND:20240222T113000
 SUMMARY:Mehrsprachig aufwachsen
@@ -14,8 +14,76 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/event/206/mehrsprachig-aufwachsen/
 END:VEVENT
 BEGIN:VEVENT
+UID:e3f66eb0230c70b5b3fad460166340df71584e55@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20260822T140000
+DTEND:20260822T170000
+SUMMARY:Ludothek Zürich Nord
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/ludothek-zuerich-nord
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/ludothek-zuerich-nord
+END:VEVENT
+BEGIN:VEVENT
+UID:bc502218115872a4179a53d535b4064a1efb395d@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261111T150000
+DTEND:20261111T173000
+SUMMARY:Indoorspielplatz
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/indoorspielplatz-regensbergstrasse
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/indoorspielplatz-regensbergstrasse
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3171dad239afc60d0fd26abf8717aff906b1ed@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261121T143000
+DTEND:20261121T173000
+SUMMARY:Kafi Plus Frieden
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kafi-plus-frieden
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kafi-plus-frieden
+END:VEVENT
+BEGIN:VEVENT
+UID:f11a1535a7614fe1fae735f7b8082fa7e8eb1ae3@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261122T221100
+SUMMARY:Workshops in Griechisch zur Persönlichkeitsentwicklung
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/workshops-griechisch-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/workshops-griechisch-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:1b7e2c4625189c3e92459cc2219e267d29ad36ab@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261207T083000
+DTEND:20261207T113000
+SUMMARY:Ausverkauf Herbst-/Winterartikel im Secondhandshop
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/sommerausverkauf-secondhandshop
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/sommerausverkauf-secondhandshop
+END:VEVENT
+BEGIN:VEVENT
+UID:01bda62cef8fb8f638d0fb194e7246e4788351b9@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261212T093000
+DTEND:20261212T103000
+SUMMARY:StrongME — Move. Play. Restore.
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/strongme-move-play-restore-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/strongme-move-play-restore-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:2e665586d683f18b246fcc599972ce068e29b4d1@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20261218T170000
+SUMMARY:Kinderbetreuung am Abend
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kinderbetreuung-am-abend-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kinderbetreuung-am-abend-accu
+END:VEVENT
+BEGIN:VEVENT
 UID:37c2fb15d3f7944a2eb5270b0231054ba7d443c9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:AtoZ English
 LOCATION:Karussell Familienzentrum Region Baden
@@ -24,7 +92,7 @@ URL:https://www.karussell-baden.ch/angebote/event/66/atoz-english/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e1f6b304f045f9f38cbad54e4a17a73a9d89891@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:Babysittervermittlung
 LOCATION:Karussell Familienzentrum Region Baden
@@ -33,7 +101,7 @@ URL:https://www.karussell-baden.ch/angebote/event/59/babysittervermittlung/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8cc0acc18ca5cdbc14ff5862714e794a7de6a69@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:Gesprächsgruppe «Schmetterlingsseelen»
 LOCATION:Karussell Familienzentrum Region Baden
@@ -42,7 +110,7 @@ URL:https://www.karussell-baden.ch/angebote/event/57/gespraechsgruppe-schmetterl
 END:VEVENT
 BEGIN:VEVENT
 UID:43d0a26a32085908b2272d45b06299f8897aa61f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:Mentale Geburtsvorbereitung mit HypnoBirthing®
 LOCATION:Karussell Familienzentrum Region Baden
@@ -51,7 +119,7 @@ URL:https://www.karussell-baden.ch/angebote/event/34/mentale-geburtsvorbereitung
 END:VEVENT
 BEGIN:VEVENT
 UID:25844db0035d6ad01cc0ed1ae67913b327b1f95e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:Mütter- und Väterberatung
 LOCATION:Karussell Familienzentrum Region Baden
@@ -60,7 +128,7 @@ URL:https://www.karussell-baden.ch/angebote/event/53/muetter-und-vaeterberatung/
 END:VEVENT
 BEGIN:VEVENT
 UID:3a0254ea1c8f41b0d74b3d1c22acf3c21ee1c11e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:Psychosoziale Beratung für Menschen mit Fluchterfahrung
 LOCATION:Karussell Familienzentrum Region Baden
@@ -69,7 +137,7 @@ URL:https://www.karussell-baden.ch/angebote/event/325/psychosoziale-beratung-fue
 END:VEVENT
 BEGIN:VEVENT
 UID:f5cc379bc15575e5d7bc49b7f90f284c8bc637f1@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:SPIELwiese
 LOCATION:Karussell Familienzentrum Region Baden
@@ -78,7 +146,7 @@ URL:https://www.karussell-baden.ch/angebote/event/286/spielwiese/
 END:VEVENT
 BEGIN:VEVENT
 UID:badd2502618a32307bc8396c6f6c276f2ede4e21@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T000000
 SUMMARY:«Löwenkinder»-Treff
 LOCATION:Karussell Familienzentrum Region Baden
@@ -87,7 +155,7 @@ URL:https://www.karussell-baden.ch/angebote/event/21/loewenkinder-treff/
 END:VEVENT
 BEGIN:VEVENT
 UID:c218dcd43caef0f15f92a7a24780356cfd5714fd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T082000
 DTEND:20270104T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -97,7 +165,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d3c72d8e71a918aff5a2bc5413a7e49e7c081c7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T150000
 SUMMARY:Babysitting-Kurs
@@ -107,7 +175,7 @@ URL:https://www.karussell-baden.ch/angebote/event/94/babysitting-kurs/
 END:VEVENT
 BEGIN:VEVENT
 UID:324186c1146c364832017e6ae3690ed552b82f8b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T095000
 SUMMARY:Eltern-Kind-Turnen
@@ -117,7 +185,7 @@ URL:https://www.karussell-baden.ch/angebote/event/10/eltern-kind-turnen/
 END:VEVENT
 BEGIN:VEVENT
 UID:e8c47866d7c44976bb874cb2824e1b9d40c837d4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T170000
 SUMMARY:Elternrunde: Elternbildung Bezirk Baden/Wettingen
@@ -127,7 +195,7 @@ URL:https://www.karussell-baden.ch/angebote/event/155/elternrunde-elternbildung-
 END:VEVENT
 BEGIN:VEVENT
 UID:0a916b760f4a2dda9837152e7dec6283f1f0498d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T110000
 SUMMARY:Frauentreff
@@ -137,7 +205,7 @@ URL:https://www.karussell-baden.ch/angebote/event/60/frauentreff/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1b438af2eeaecc3d9d70e47fbee75edcd0e85e0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T120000
 SUMMARY:Handarbeits-Treff
@@ -147,7 +215,7 @@ URL:https://www.karussell-baden.ch/angebote/event/27/handarbeits-treff/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fb0b85abafe45d9ee3e96a17b2bb26ed219726@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T120000
 SUMMARY:Individuelle Beratung zur Arbeitsmarktintegration
@@ -157,7 +225,7 @@ URL:https://www.karussell-baden.ch/angebote/event/62/individuelle-beratung-zur-a
 END:VEVENT
 BEGIN:VEVENT
 UID:7da8b82eca280c7e74777240f9ea87395595b904@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -167,7 +235,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f541f53921a44846c03588e91b5441b8c10536d0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T110000
 SUMMARY:Muttertags-Basteln
@@ -177,7 +245,7 @@ URL:https://www.karussell-baden.ch/angebote/event/139/muttertags-basteln/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0b099cfaff95fa783617b8183f2bfa7ad93db5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T110000
 SUMMARY:Plauderbrunch für Alleinerziehende
@@ -187,7 +255,7 @@ URL:https://www.karussell-baden.ch/angebote/event/332/plauderbrunch-fuer-alleine
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e7361cc847ba7f64afe946310b1438f6a933f1@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -197,7 +265,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:916192b49e3cafb31cb92083da86625c541d62bb@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T160000
 SUMMARY:Samariterkurse «Notfälle bei KleinkindernPLUS»
@@ -207,7 +275,7 @@ URL:https://www.karussell-baden.ch/angebote/event/82/samariterkurse-notfaelle-be
 END:VEVENT
 BEGIN:VEVENT
 UID:4a68931264848efd44dcedd00ebeae3d428cdf0a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T101500
 SUMMARY:Sinnes-Reise
@@ -217,7 +285,7 @@ URL:https://www.karussell-baden.ch/angebote/event/319/sinnes-reise/
 END:VEVENT
 BEGIN:VEVENT
 UID:192d1e42e1b6e0d8a3c370b8264b7fcf7adcb93e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T110000
 SUMMARY:Väter-Kinder-Frühstück
@@ -227,7 +295,7 @@ URL:https://www.karussell-baden.ch/angebote/event/7/vaeter-kinder-fruehstueck/
 END:VEVENT
 BEGIN:VEVENT
 UID:b144009ff759147587cd1207c9beb0f027aca524@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T090000
 DTEND:20270104T120000
 SUMMARY:Wimpelkette nähen
@@ -237,7 +305,7 @@ URL:https://www.karussell-baden.ch/angebote/event/329/wimpelkette-naehen/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a7172ca832687e963ab4c01b4609063fbd8f57@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T092000
 DTEND:20270104T102000
 SUMMARY:Babys entdecken die Welt
@@ -247,7 +315,7 @@ URL:https://www.karussell-baden.ch/angebote/event/209/babys-entdecken-die-welt/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b4208d7352dffdfc761a3cd78496cd54b354e51@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T092000
 DTEND:20270104T101000
 SUMMARY:Eltern-Kind-Singen
@@ -257,7 +325,7 @@ URL:https://www.karussell-baden.ch/angebote/event/12/eltern-kind-singen/
 END:VEVENT
 BEGIN:VEVENT
 UID:dd2bef0be45f640d89e58532c76049eff174f738@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T101500
 SUMMARY:Babykonzert "Blub Blub"
@@ -267,7 +335,7 @@ URL:https://www.karussell-baden.ch/angebote/event/334/babykonzert-blub-blub/
 END:VEVENT
 BEGIN:VEVENT
 UID:f2cfe8a799a195f3ce004eec941b41ff7362bdce@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Fasnachts-Basteln
@@ -277,7 +345,7 @@ URL:https://www.karussell-baden.ch/angebote/event/265/fasnachts-basteln/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad8ea8ed8499399053f20cee5ff1304f97aedc25@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Frühe Ausdrucksformen -  Baby-Signale verstehen
@@ -287,7 +355,7 @@ URL:https://www.karussell-baden.ch/angebote/event/270/fruehe-ausdrucksformen-bab
 END:VEVENT
 BEGIN:VEVENT
 UID:bf47d35534e6fd1707659908ad0c5ac4dc6a5fda@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Frühlings-Basteln
@@ -297,7 +365,7 @@ URL:https://www.karussell-baden.ch/angebote/event/135/fruehlings-basteln/
 END:VEVENT
 BEGIN:VEVENT
 UID:5cee75b4c2a86f6a33e472b5502a506661989e3e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Gut vorbereitet für Kindergarten und Schule
@@ -307,7 +375,7 @@ URL:https://www.karussell-baden.ch/angebote/event/316/gut-vorbereitet-fuer-kinde
 END:VEVENT
 BEGIN:VEVENT
 UID:5930e7c1cbbea49b8425e02c7fbfa36f85b0ad82@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T101500
 SUMMARY:Music Together
@@ -317,7 +385,7 @@ URL:https://www.karussell-baden.ch/angebote/event/302/music-together/
 END:VEVENT
 BEGIN:VEVENT
 UID:a3cc85f9050e96138cd1a8dbf2b4e65ea080dca5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T101500
 SUMMARY:Theater-Karussell "Licht & Schatten"
@@ -327,7 +395,7 @@ URL:https://www.karussell-baden.ch/angebote/event/336/theater-karussell-licht-sc
 END:VEVENT
 BEGIN:VEVENT
 UID:805f6507348be011e361e1459c00a6f567707236@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Vatertags-Basteln
@@ -337,7 +405,7 @@ URL:https://www.karussell-baden.ch/angebote/event/140/vatertags-basteln/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7160a355b72cc63e389e78bf60e0f6a5d2a9582@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T110000
 SUMMARY:Wutkissen bemalen zum «No Hitting Day»
@@ -347,7 +415,7 @@ URL:https://www.karussell-baden.ch/angebote/event/340/wutkissen-bemalen-zum-no-h
 END:VEVENT
 BEGIN:VEVENT
 UID:b539d09189a7e530c8477af168a38ea463055a04@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T093000
 DTEND:20270104T113000
 SUMMARY:Zwillingseltern-Treff
@@ -357,7 +425,7 @@ URL:https://www.karussell-baden.ch/angebote/event/23/zwillingseltern-treff/
 END:VEVENT
 BEGIN:VEVENT
 UID:b070472c0ec31076be940cf72e403ef55f464b17@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T095000
 DTEND:20270104T105000
 SUMMARY:Babymassage
@@ -367,7 +435,7 @@ URL:https://www.karussell-baden.ch/angebote/event/52/babymassage/
 END:VEVENT
 BEGIN:VEVENT
 UID:325c7690c72f3f2c3601877e3c3338457a6bdd61@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T100000
 DTEND:20270104T104500
 SUMMARY:Eltern-Kind Bewegung & Tanz
@@ -377,7 +445,7 @@ URL:https://www.karussell-baden.ch/angebote/event/281/eltern-kind-bewegung-tanz/
 END:VEVENT
 BEGIN:VEVENT
 UID:0ecc79cc383793de55b9e87835e0ec731eb3587e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T100000
 DTEND:20270104T110000
 SUMMARY:Familien-Yoga
@@ -387,7 +455,7 @@ URL:https://www.karussell-baden.ch/angebote/event/328/familien-yoga/
 END:VEVENT
 BEGIN:VEVENT
 UID:5a8c96321dd8a8b8eae6093f889915dfe1dbfbb5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T100000
 DTEND:20270104T130000
 SUMMARY:Fantasiespiel mit den Jüngsten
@@ -397,7 +465,7 @@ URL:https://www.karussell-baden.ch/angebote/event/331/fantasiespiel-mit-den-juen
 END:VEVENT
 BEGIN:VEVENT
 UID:e04c856b60fc56092f619e1b6eb0543e6da126c4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T100000
 DTEND:20270104T120000
 SUMMARY:Trage-Kafi
@@ -407,7 +475,7 @@ URL:https://www.karussell-baden.ch/angebote/event/54/trage-kafi/
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe7b1abedce0a9393a04842b4e19126073058df@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T101000
 DTEND:20270104T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -417,7 +485,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca94e191bddae81ac5352b2f19c2a2c2138ad67@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T110000
 DTEND:20270104T160000
 SUMMARY:Tag des offenen Karussells
@@ -427,7 +495,7 @@ URL:https://www.karussell-baden.ch/angebote/event/342/tag-des-offenen-karussells
 END:VEVENT
 BEGIN:VEVENT
 UID:aadc131eb59205dd9dae7f2e85c5d2ce311a9426@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T130000
 DTEND:20270104T140000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -437,7 +505,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba0dbb56bfd2f7a9d6787b8e6aa4d7c45693af7b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T133000
 DTEND:20270104T163000
 SUMMARY:Playgroup «Sanrays»
@@ -447,7 +515,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:60368484d726a70f2cde8d8d827ef9b05d1bc82e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T160000
 SUMMARY:Femmes-Tische «Spanisch»
@@ -457,7 +525,7 @@ URL:https://www.karussell-baden.ch/angebote/event/42/femmes-tische-spanisch/
 END:VEVENT
 BEGIN:VEVENT
 UID:401534f2d962454d2ee3185983c5cfdd367ff589@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T170000
 SUMMARY:Flickservice
@@ -467,7 +535,7 @@ URL:https://www.karussell-baden.ch/angebote/event/240/flickservice/
 END:VEVENT
 BEGIN:VEVENT
 UID:16bcd180148448182fb6f38202a17148ac689153@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T170000
 SUMMARY:Kindercoiffeuse
@@ -477,7 +545,7 @@ URL:https://www.karussell-baden.ch/angebote/event/74/kindercoiffeuse/
 END:VEVENT
 BEGIN:VEVENT
 UID:b83eb8b53ba936ff9d27b327c4d2eb9f7f917a87@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T170000
 SUMMARY:Kinderhütedienst
@@ -487,7 +555,7 @@ URL:https://www.karussell-baden.ch/angebote/event/51/kinderhuetedienst/
 END:VEVENT
 BEGIN:VEVENT
 UID:72a21d0bf4074a089e43c3f21e400ee8737cf7ae@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T170000
 SUMMARY:Mütter- und Väterberatung
@@ -497,7 +565,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ff596d52b91d22dfe7c48486aa5d8fd7f52bbac@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T170000
 SUMMARY:Näh- und Flickatelier
@@ -507,7 +575,7 @@ URL:https://www.karussell-baden.ch/angebote/event/26/naeh-und-flickatelier/
 END:VEVENT
 BEGIN:VEVENT
 UID:f18282e98e943d43589c09b2394e23c9272b7f13@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T151500
 SUMMARY:Ostereier färben
@@ -517,7 +585,7 @@ URL:https://www.karussell-baden.ch/angebote/event/137/ostereier-faerben/
 END:VEVENT
 BEGIN:VEVENT
 UID:77dfaec9e6db6d267e0b588b74b9274e3b9fca99@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T160000
 SUMMARY:Osterhasen backen
@@ -527,7 +595,7 @@ URL:https://www.karussell-baden.ch/angebote/event/136/osterhasen-backen/
 END:VEVENT
 BEGIN:VEVENT
 UID:85ba8fa85eb5c93638aa881523dde7e84de1c613@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T153000
 SUMMARY:Schenk mir eine Geschichte Polnisch
@@ -537,7 +605,7 @@ URL:https://www.karussell-baden.ch/angebote/event/338/schenk-mir-eine-geschichte
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b7f1aba93487b1fe810b91270837e7784b9079@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T153000
 SUMMARY:Schenk mir eine Geschichte Spanisch
@@ -547,7 +615,7 @@ URL:https://www.karussell-baden.ch/angebote/event/35/schenk-mir-eine-geschichte-
 END:VEVENT
 BEGIN:VEVENT
 UID:d66487d96287deb35123ae7cfae50122655b9ee9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T140000
 DTEND:20270104T160000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -557,7 +625,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb9389981b3d8a6bd9a121807e0ae94c809b670d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T141500
 DTEND:20270104T151500
 SUMMARY:Pilates Mattentraining mit Baby-/Kinderbetreuung
@@ -567,7 +635,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:2e346edebb5265c6df01b9a97f12c5b647627e3e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T143000
 DTEND:20270104T153000
 SUMMARY:Klanggeschichte
@@ -577,7 +645,7 @@ URL:https://www.karussell-baden.ch/angebote/event/245/klanggeschichte/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1b6d9f6c0e518c8414b60b5eb7fedbc195de99a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T164500
 SUMMARY:AquaPlay-Nachmittag
@@ -587,7 +655,7 @@ URL:https://www.karussell-baden.ch/angebote/event/160/aquaplay-nachmittag/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8b8dfccbff863c8d90384a6b637aee126944f65@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T170000
 SUMMARY:Briobahn-Nachmittag
@@ -597,7 +665,7 @@ URL:https://www.karussell-baden.ch/angebote/event/30/briobahn-nachmittag/
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb41924a8a93ae31e2c5b318e92811ac455bc7d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T163000
 SUMMARY:Figuren-Plausch
@@ -607,7 +675,7 @@ URL:https://www.karussell-baden.ch/angebote/event/133/figuren-plausch/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad1f322f9e8a6b843e2be16488405e678c793644@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T160000
 SUMMARY:Frühlings-Singen
@@ -617,7 +685,7 @@ URL:https://www.karussell-baden.ch/angebote/event/184/fruehlings-singen/
 END:VEVENT
 BEGIN:VEVENT
 UID:04f5a7f9054cbbf28acc374ad215e1d856a21720@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T163000
 SUMMARY:Kinderbrocki
@@ -627,7 +695,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:491c60a9a2468fd29e638621af3fd849657f95d4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T163000
 SUMMARY:Museums-Karussell
@@ -637,7 +705,7 @@ URL:https://www.karussell-baden.ch/angebote/event/335/museums-karussell/
 END:VEVENT
 BEGIN:VEVENT
 UID:303910bfdeca3e6b21e3132866160dc6c162a4fa@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T164500
 SUMMARY:Spielen mit Wasser "Götsche & Pflotsche"
@@ -647,7 +715,7 @@ URL:https://www.karussell-baden.ch/angebote/event/300/spielen-mit-wasser-goetsch
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5fd965ce968c22068caf8f676479681dc01994@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T150000
 DTEND:20270104T170000
 SUMMARY:Treffpunktcafé
@@ -657,7 +725,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0630f022dec9d9f41ca2a764bb12564296fee4e9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T153000
 DTEND:20270104T163000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -667,7 +735,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:48c82dffd24a1d7e43209f598de7d9f8d52a6a3c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T153000
 DTEND:20270104T170000
 SUMMARY:Schenk mir eine Geschichte Portugiesisch
@@ -677,7 +745,7 @@ URL:https://www.karussell-baden.ch/angebote/event/36/schenk-mir-eine-geschichte-
 END:VEVENT
 BEGIN:VEVENT
 UID:e351d0caaf5f3bf28fbc0d4411329ad7456933ab@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T153000
 DTEND:20270104T170000
 SUMMARY:Schenk mir eine Geschichte Ukrainisch
@@ -687,7 +755,7 @@ URL:https://www.karussell-baden.ch/angebote/event/37/schenk-mir-eine-geschichte-
 END:VEVENT
 BEGIN:VEVENT
 UID:7672d377ba892c679f899b6e5ce8231b5b319410@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T160000
 DTEND:20270104T170000
 SUMMARY:BilderBuchZeit
@@ -697,7 +765,7 @@ URL:https://www.karussell-baden.ch/angebote/event/247/bilderbuchzeit/
 END:VEVENT
 BEGIN:VEVENT
 UID:1789e5eaa16c9c4d7f3d3f71b8e8de6fe2d73eae@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T160000
 DTEND:20270104T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -707,7 +775,7 @@ URL:https://www.karussell-baden.ch/angebote/event/68/russische-gruppe-umka/
 END:VEVENT
 BEGIN:VEVENT
 UID:529ea2fd4361e9cc7c4b95cc24e61084e0ff8fb8@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T170000
 DTEND:20270104T193000
 SUMMARY:Mitgliederversammlung
@@ -717,7 +785,7 @@ URL:https://www.karussell-baden.ch/angebote/event/123/mitgliederversammlung/
 END:VEVENT
 BEGIN:VEVENT
 UID:f9992a763072b236f8bb4b9a8b551db3c267e54c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T170000
 DTEND:20270104T180000
 SUMMARY:Playgroup «Sanrays»
@@ -727,7 +795,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd49abb6bcfc71677d5e633f3a437b0eaab1000@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T173000
 DTEND:20270104T183000
 SUMMARY:Aerobic Kids
@@ -737,7 +805,7 @@ URL:https://www.karussell-baden.ch/angebote/event/283/aerobic-kids/
 END:VEVENT
 BEGIN:VEVENT
 UID:e45897baba9dfb2506cb650b06ae76155458933c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T173000
 DTEND:20270104T193000
 SUMMARY:Lerntreff Baden
@@ -747,7 +815,7 @@ URL:https://www.karussell-baden.ch/angebote/event/301/lerntreff-baden/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8614b6d924bb31bb5029d8e198f9304e012071b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T180000
 DTEND:20270104T190000
 SUMMARY:Aerobic für Frauen
@@ -757,7 +825,7 @@ URL:https://www.karussell-baden.ch/angebote/event/284/aerobic-fuer-frauen/
 END:VEVENT
 BEGIN:VEVENT
 UID:5af07fd9f6cac1604f7e1c1b5604c4f1d4b82354@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T190000
 DTEND:20270104T210000
 SUMMARY:Beratungstreff für getrenntlebende Eltern
@@ -767,7 +835,7 @@ URL:https://www.karussell-baden.ch/angebote/event/55/beratungstreff-fuer-getrenn
 END:VEVENT
 BEGIN:VEVENT
 UID:625941fc47da48e279bc623af267395b202b384c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T190000
 DTEND:20270104T210000
 SUMMARY:Grosse Gefühle\, starke Verbindung
@@ -777,7 +845,7 @@ URL:https://www.karussell-baden.ch/angebote/event/333/grosse-gefuehle-starke-ver
 END:VEVENT
 BEGIN:VEVENT
 UID:f914f8abbfa329b24757e88c41cc7226fef0f8cc@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T190000
 DTEND:20270104T220000
 SUMMARY:Treff für Eltern von Kindern mit Autismus und Asperger-Syndrom
@@ -787,7 +855,7 @@ URL:https://www.karussell-baden.ch/angebote/event/56/treff-fuer-eltern-von-kinde
 END:VEVENT
 BEGIN:VEVENT
 UID:fe1a3edcb8a54f1b9c1638f5c47c258186c8dbe0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T193000
 DTEND:20270104T213000
 SUMMARY:Elternkurs: mit Gelassenheit erziehen (nach STEP)
@@ -797,7 +865,7 @@ URL:https://www.karussell-baden.ch/angebote/event/29/elternkurs-mit-gelassenheit
 END:VEVENT
 BEGIN:VEVENT
 UID:5511be5cb6053aa80827f042d4e35e914a07dd33@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T193000
 DTEND:20270104T213000
 SUMMARY:Mehr Beziehung\, weniger Stress
@@ -807,7 +875,7 @@ URL:https://www.karussell-baden.ch/angebote/event/258/mehr-beziehung-weniger-str
 END:VEVENT
 BEGIN:VEVENT
 UID:8e41af366c26c67a45033f6f8bece68d00f00b59@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T193000
 DTEND:20270104T213000
 SUMMARY:Zu laut\, zu wild\, zu viel!
@@ -817,7 +885,7 @@ URL:https://www.karussell-baden.ch/angebote/event/337/zu-laut-zu-wild-zu-viel/
 END:VEVENT
 BEGIN:VEVENT
 UID:969d91bf7a62ababb3037d059b0e31af3ebdc218@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270104T201500
 DTEND:20270104T221500
 SUMMARY:Günstige Online-Inputs für Eltern
@@ -827,7 +895,7 @@ URL:https://www.karussell-baden.ch/angebote/event/259/guenstige-online-inputs-fu
 END:VEVENT
 BEGIN:VEVENT
 UID:4bb0f80704fa09e7309785adbb14d5eebc85efe6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T090000
 DTEND:20270105T095000
 SUMMARY:Eltern-Kind-Turnen
@@ -837,7 +905,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0da734ff456af3019e8397758a507aaaa90e7e52@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T090000
 DTEND:20270105T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -847,7 +915,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ad00c7c1b7850b5006a8d8c7063e411f4bd4363@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T090000
 DTEND:20270105T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -857,7 +925,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:16451ad5addc93a28fa81080d380f90dfabd3896@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T092000
 DTEND:20270105T112000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -866,8 +934,18 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:ba03cb6a211083baa9390831726aa841776e4d24@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270105T093000
+DTEND:20270105T110000
+SUMMARY:PEKiP® für dich und dein Kind (Start im Januar 2027)
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/pekip-winter-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/pekip-winter-accu
+END:VEVENT
+BEGIN:VEVENT
 UID:5d320a9a15c08d943e90b1bd97a693e3bdfe329e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T101000
 DTEND:20270105T110000
 SUMMARY:Eltern-Kind-Turnen
@@ -877,7 +955,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e568f378cd060d21e57198e0c4647ffc570d9a31@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T140000
 DTEND:20270105T170000
 SUMMARY:Kindercoiffeuse
@@ -887,7 +965,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b1f9ae0bc15bd17457c969f98ccda82c5e35fe7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T140000
 DTEND:20270105T153000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -897,7 +975,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e0e279a7097fa48d495f66ef2d007a49c99df53@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T150000
 DTEND:20270105T170000
 SUMMARY:Treffpunktcafé
@@ -907,7 +985,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:926b18a56396086de7cfddc9759bf0de370449a0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T151500
 DTEND:20270105T164500
 SUMMARY:Krabbelgruppe "Karussell"
@@ -917,7 +995,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7626331d83c126c2bf5901ec0dacaf6bdbe4272b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270105T180000
 DTEND:20270105T190000
 SUMMARY:Aerobic für Frauen
@@ -926,8 +1004,26 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:c9a42bef13e644a1a7b1dc1e9d15e8e709a191bd@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270106T060100
+SUMMARY:ELCH Angebot
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/pekip-fuer-dich-und-dein-kind-start-im-winter
+URL:https://zentrumelch.ch/angebote-accu/detail/pekip-fuer-dich-und-dein-kind-start-im-winter
+END:VEVENT
+BEGIN:VEVENT
+UID:8fdcfde2e8f09651af4456b086091143a31d5ce7@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270106T060100
+SUMMARY:Kafi Plus Briobahn
+LOCATION:Zentrum ELCH Krokodil
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Krokodil | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/kafi-plus-briobahn
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/kafi-plus-briobahn
+END:VEVENT
+BEGIN:VEVENT
 UID:024d7ddf849bbd0c72d72a27ab86b2ac566db6fd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T082000
 DTEND:20270106T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -937,7 +1033,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:afb2538a77b44f47f67612f5e5440e34e967348e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T090000
 DTEND:20270106T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -947,7 +1043,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a343f53a71e5216dde10c8f5341e0718de2185e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T090000
 DTEND:20270106T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -957,7 +1053,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8c738b6926e1a2e0cf35de000cbe3285335e98a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T093000
 DTEND:20270106T101500
 SUMMARY:Music Together
@@ -967,7 +1063,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d15c8408467b5c7a7b014668baf54a82003c45@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T101000
 DTEND:20270106T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -977,7 +1073,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6e7539f68d76fb3caa3570461865be0cab4155@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T140000
 DTEND:20270106T170000
 SUMMARY:Mütter- und Väterberatung
@@ -987,7 +1083,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:01d20c8d983ba6bca88b6b489aff97171ef782f7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T140000
 DTEND:20270106T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -997,7 +1093,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d89e9df999c99a793f22687aa79d98e9cba903b6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T150000
 DTEND:20270106T163000
 SUMMARY:Kinderbrocki
@@ -1007,7 +1103,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ccd5693052883d5b555a4e76180865112e1b8c8@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270106T150000
 DTEND:20270106T170000
 SUMMARY:Treffpunktcafé
@@ -1016,8 +1112,18 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:e04f1e87dbd1ae9d128028a2acbb64abd7efd59f@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270106T160000
+DTEND:20270106T170000
+SUMMARY:Kafi Plus Bastelatelier
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kafi-plus-bastelatelier
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kafi-plus-bastelatelier
+END:VEVENT
+BEGIN:VEVENT
 UID:1ce290487217dbee98d061df92c30195e6cbb714@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T090000
 DTEND:20270107T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1027,7 +1133,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e36beb90904857a51824642a7c4b74d8b3f8e05@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T090000
 DTEND:20270107T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1037,7 +1143,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:11efc63ecc78cefcc7e05669540e5958da6ca415@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T092000
 DTEND:20270107T102000
 SUMMARY:Babys entdecken die Welt
@@ -1047,7 +1153,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a462a5838f035451a531716222026c20321d771@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T092000
 DTEND:20270107T101000
 SUMMARY:Eltern-Kind-Singen
@@ -1057,7 +1163,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fc06e5e76a428507d882a5df8dbb0a775fc1af@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T093000
 DTEND:20270107T123000
 SUMMARY:Individuelle Beratung zur Arbeitsmarktintegration
@@ -1067,7 +1173,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:21c3d7af2ee876a464122f0995ba8952682f7e03@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T093000
 DTEND:20270107T113000
 SUMMARY:Russische Gruppe «Umka»
@@ -1077,7 +1183,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:3620679047394b24d3375d678d3f370f7a0184d8@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T100000
 DTEND:20270107T110000
 SUMMARY:Babys entdecken die Welt
@@ -1087,7 +1193,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ecff5b7a0158ece7732619b1121a6dca53c42bb7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T103000
 DTEND:20270107T112000
 SUMMARY:Eltern-Kind-Singen
@@ -1097,7 +1203,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:43ebf0634e95b55350de5491ce33fb298d70d254@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T140000
 DTEND:20270107T170000
 SUMMARY:Flickservice
@@ -1107,7 +1213,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3f101216ca912251f1530494a7cf5970d87b3d9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T140000
 DTEND:20270107T170000
 SUMMARY:Kinderhütedienst
@@ -1117,7 +1223,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f05725caed1bdfe05c7b9c50f35bf614ff1ccab9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T140000
 DTEND:20270107T170000
 SUMMARY:Näh- und Flickatelier
@@ -1127,7 +1233,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c657f1f3f4c0a2a3e136230b046f340b1577f102@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T150000
 DTEND:20270107T183000
 SUMMARY:Mütter- und Väterberatung
@@ -1137,7 +1243,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:cecad8b17f5c3279b0c9f02937d8fdd5e920e024@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T150000
 DTEND:20270107T170000
 SUMMARY:Treffpunktcafé
@@ -1147,7 +1253,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a369da65312d5576a99a635b1d52680a0c1220@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270107T160000
 DTEND:20270107T173000
 SUMMARY:Russische Gruppe «Umka»
@@ -1157,7 +1263,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:06a2df882ada42005f4001efaa8a0aee54d90bd0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T083000
 DTEND:20270108T113000
 SUMMARY:Mütter- und Väterberatung
@@ -1167,7 +1273,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d011a2e4de4c108190c15ef03302b6331a443ae@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T090000
 DTEND:20270108T110000
 SUMMARY:Handarbeits-Treff
@@ -1177,7 +1283,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8973aa385a24afccd21496f40cc1883bcac2944@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T090000
 DTEND:20270108T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1187,7 +1293,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:117855ac85e488b738de6e0cc7bb59eeba7f2425@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T090000
 DTEND:20270108T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1197,7 +1303,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d15f7eba310b196bd22db8342f48a10fd72caa5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T140000
 DTEND:20270108T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -1207,7 +1313,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cf3c8d293eaf0c36aee197687a0c9745f093f56@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270108T150000
 DTEND:20270108T170000
 SUMMARY:Treffpunktcafé
@@ -1216,8 +1322,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:8120c5d061953fc8b8ceb46cd8389c4c011633c2@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270108T170000
+SUMMARY:Kinderbetreuung am Abend am 8. Januar 2027
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kibe-abend-jan-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kibe-abend-jan-accu
+END:VEVENT
+BEGIN:VEVENT
 UID:453f5d92be80f8bfdba564b169490170e0a69674@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270109T084500
 DTEND:20270109T124500
 SUMMARY:AtoZ English
@@ -1226,8 +1341,28 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:f3662a7faddf5f87a1675972bb458c14e248afc2@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270110T143000
+DTEND:20270110T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:8452495e0f41d2bd7d5732ac9e4d62660d38160c@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270110T143000
+DTEND:20270110T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
 UID:ff17fec16f9c73051dbeda0868db080ac4ee20a7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T082000
 DTEND:20270111T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1237,7 +1372,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8d06f9b6ea118d811b212c834135a312e0028c4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T090000
 DTEND:20270111T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1247,7 +1382,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b3bdbea86bc17a9389c4a3ccde4dee63edec13cc@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T090000
 DTEND:20270111T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1257,7 +1392,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:79d05a124c32b9da6d544b66fa5ec8f352074209@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T101000
 DTEND:20270111T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1266,8 +1401,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:61ec03637db5133a09dbdc38a740d448de453fef@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270111T110100
+SUMMARY:Kafi Plus Geschichtenzeit im Januar
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/geschichtenzeit-jan-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/geschichtenzeit-jan-reg
+END:VEVENT
+BEGIN:VEVENT
 UID:db38bdf1f39a478e0cac79e29526cda5b2845f2e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T130000
 DTEND:20270111T140000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -1277,7 +1421,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c5721dc1aa99d7d158e343dbada6b7a8818e6631@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T133000
 DTEND:20270111T163000
 SUMMARY:Playgroup «Sanrays»
@@ -1287,7 +1431,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:df75306f6e19b48f0564013c0a2e6f4e50fe9c89@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T140000
 DTEND:20270111T170000
 SUMMARY:Mütter- und Väterberatung
@@ -1297,7 +1441,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6bc208d376ceabb2d97236b8820f3a571c9de1c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T140000
 DTEND:20270111T160000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1307,7 +1451,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b2884c4bb92a2c97d3886eb0e048d9a1b9d472b6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T141500
 DTEND:20270111T151500
 SUMMARY:Pilates Mattentraining mit Baby-/Kinderbetreuung
@@ -1317,7 +1461,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae15b2054a6d15b80311ccb2589bebd887f2345@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T150000
 DTEND:20270111T163000
 SUMMARY:Kinderbrocki
@@ -1327,7 +1471,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7578b454da7c16f4c35ff216d9a38ad590ba9d2b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T150000
 DTEND:20270111T170000
 SUMMARY:Treffpunktcafé
@@ -1337,7 +1481,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc2daab6c9d7151befa90757cf18e11019586a90@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T153000
 DTEND:20270111T163000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -1347,7 +1491,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1046ef53f9589adfbf2e512e0adaa638d3240a37@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270111T170000
 DTEND:20270111T180000
 SUMMARY:Playgroup «Sanrays»
@@ -1357,7 +1501,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:05b75bab355959a15960ad6af154a2d3ce942675@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T090000
 DTEND:20270112T095000
 SUMMARY:Eltern-Kind-Turnen
@@ -1367,7 +1511,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8256305fabaf55e7ce9359fcac8e28b3d18f2d0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T090000
 DTEND:20270112T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1377,7 +1521,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:211567d1802789af6193f0ea0ed4b642715e04e4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T090000
 DTEND:20270112T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1387,7 +1531,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:2e2b4feb012757e60781f64724ebf58e8016fa77@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T092000
 DTEND:20270112T112000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1397,7 +1541,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:566d9ca69bf64037e9ff03e27f450b985b1366ac@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T101000
 DTEND:20270112T110000
 SUMMARY:Eltern-Kind-Turnen
@@ -1407,7 +1551,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e620b1eeaae3167107c1095eed78b0304c5676@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T140000
 DTEND:20270112T153000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1417,7 +1561,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c29d7227543df336346f91299f3f83b290d213cf@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T150000
 DTEND:20270112T170000
 SUMMARY:Treffpunktcafé
@@ -1427,7 +1571,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:2858f378f7a477167ce2694b54eac061bdb58deb@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T151500
 DTEND:20270112T164500
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1436,8 +1580,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:6b9e314cbdc66c68fd8f4b4f92779b6c7e247d83@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270112T160000
+SUMMARY:Stillberatung
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/stillberatung-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/stillberatung-accu
+END:VEVENT
+BEGIN:VEVENT
 UID:a5682145c49c64725c6c154c873cb39f7cc87a43@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270112T173000
 DTEND:20270112T183000
 SUMMARY:Aerobic Kids
@@ -1447,7 +1600,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7d62c7fb5d0bee18df4f73161e7a1208d2aa008f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T082000
 DTEND:20270113T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1457,7 +1610,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:847addf78050b31266065b195cf3a07d4f419c1d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T090000
 DTEND:20270113T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1467,7 +1620,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a055de37ee6212e9d5103b7629099b71f25f064b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T090000
 DTEND:20270113T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1477,7 +1630,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:be4ff8355cda6bca1e71aaa65b21ea3660f8679a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T093000
 DTEND:20270113T101500
 SUMMARY:Music Together
@@ -1487,7 +1640,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:fe954b0d6bd4defe4b106b2566cef10ec8639e4d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T101000
 DTEND:20270113T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1496,8 +1649,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:fb417a0a0a2e7486b6be40c6670968ae8b8c31c8@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270113T130100
+SUMMARY:Kasperli-Theater im Krokodil
+LOCATION:Zentrum ELCH Krokodil
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Krokodil | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/kasperli-krokodil
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/kasperli-krokodil
+END:VEVENT
+BEGIN:VEVENT
 UID:62ea4a25913d2d28f49f481cbe345c330a3d6142@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T140000
 DTEND:20270113T170000
 SUMMARY:Mütter- und Väterberatung
@@ -1507,7 +1669,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6096e16d5b7806cba83eaa3d55a5b08f61f96f6b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T140000
 DTEND:20270113T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -1517,7 +1679,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef9f6ba4b1c29be4f69b15c33d6c40f2b104feda@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T150000
 DTEND:20270113T163000
 SUMMARY:Kinderbrocki
@@ -1527,7 +1689,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5bc08784565208cadd0cda87319b7641efb8b55f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T150000
 DTEND:20270113T170000
 SUMMARY:Treffpunktcafé
@@ -1536,8 +1698,18 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:09828e2b91b87c5e1aadc92a512baf1d33bcf8a2@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270113T160000
+DTEND:20270113T163000
+SUMMARY:Kafi Plus Geschichtenzeit
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kafi-plus-geschichtenzeit-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kafi-plus-geschichtenzeit-cece
+END:VEVENT
+BEGIN:VEVENT
 UID:de8b8c3fe40bf31c6086450c383738bb61ecf1b9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270113T173000
 DTEND:20270113T203000
 SUMMARY:Näh- und Flickatelier
@@ -1547,7 +1719,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8953f412568f94a1b7953e6abf54797ab601486f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T090000
 DTEND:20270114T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1557,7 +1729,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:bee163374fcb5befcd9a17514c12edc680421582@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T090000
 DTEND:20270114T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1567,7 +1739,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:50b725b21354c8963131dc528336580c8f6c704b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T092000
 DTEND:20270114T102000
 SUMMARY:Babys entdecken die Welt
@@ -1577,7 +1749,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b01cea40647eabe62466640e378962ef231a3442@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T092000
 DTEND:20270114T101000
 SUMMARY:Eltern-Kind-Singen
@@ -1587,7 +1759,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b030b4caba53e8d045f29d640a47cf7995e8825@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T093000
 DTEND:20270114T113000
 SUMMARY:Russische Gruppe «Umka»
@@ -1597,7 +1769,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:262b15590bad4ec91a55159503ca18e17ecf5ef0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T100000
 DTEND:20270114T110000
 SUMMARY:Babys entdecken die Welt
@@ -1607,7 +1779,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d597649bd71f78c463bd17bc590afa50f7e40421@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T103000
 DTEND:20270114T112000
 SUMMARY:Eltern-Kind-Singen
@@ -1617,7 +1789,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1898acadc7e861b7107af5337775eaa7516b1b7f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T140000
 DTEND:20270114T170000
 SUMMARY:Flickservice
@@ -1627,7 +1799,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f7feb3bf008d039adee320ae74f0f831690f92f3@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T140000
 DTEND:20270114T170000
 SUMMARY:Kinderhütedienst
@@ -1636,8 +1808,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:d4af4cea3a1a0b34368ea055be6ed75db1c2842e@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270114T140100
+SUMMARY:Hauen\, beissen\, kratzen -was können Eltern tun?
+LOCATION:Zentrum ELCH Krokodil
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Krokodil | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/hauen-beissen-kratzen-elternbildung-krokodil
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/hauen-beissen-kratzen-elternbildung-krokodil
+END:VEVENT
+BEGIN:VEVENT
 UID:6505cd0d14c3d953067c0a6d31bd34decd834d15@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T150000
 DTEND:20270114T183000
 SUMMARY:Mütter- und Väterberatung
@@ -1647,7 +1828,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3380e221784893da1edae404f87814d75e02005@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T150000
 DTEND:20270114T170000
 SUMMARY:Treffpunktcafé
@@ -1657,7 +1838,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6f567c20585577ebecbff511b1a051f4db365767@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T160000
 DTEND:20270114T173000
 SUMMARY:Russische Gruppe «Umka»
@@ -1667,7 +1848,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:2164e8fb1f5717e54a88a1e5ecc8ce45d17590d4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270114T173000
 DTEND:20270114T193000
 SUMMARY:Lerntreff Baden
@@ -1677,7 +1858,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f1c2a23e5b506c0cd345a6c3083ff4f700974ad@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T083000
 DTEND:20270115T113000
 SUMMARY:Mütter- und Väterberatung
@@ -1687,7 +1868,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8844600477c432ad3d28f8ec0ebbacf97934650c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T090000
 DTEND:20270115T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1697,7 +1878,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:98915c5227478eb2fcd6a69379c83ca00051d070@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T090000
 DTEND:20270115T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1707,7 +1888,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5bb7818bbb4f6adb94ba11161d816b75c0aa6e6a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T140000
 DTEND:20270115T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -1717,7 +1898,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:dac73e27ea5831ea8eeeaf35ff2c63bef9c30261@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T140000
 DTEND:20270115T153000
 SUMMARY:Schenk mir eine Geschichte Polnisch
@@ -1727,7 +1908,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:3809ca881f289d9e0691077d3606fc6fc7ed6a23@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270115T150000
 DTEND:20270115T170000
 SUMMARY:Treffpunktcafé
@@ -1736,8 +1917,17 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:c638ac9b9705fa71d17a71ac77d2e43af9db0a19@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270115T150100
+SUMMARY:Kinderbetreuung am Abend am 15. Januar 2027
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-januar-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-januar-reg
+END:VEVENT
+BEGIN:VEVENT
 UID:7c7b85d1f19a20297f1965ace2d5b90fd7976dcf@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270116T084500
 DTEND:20270116T124500
 SUMMARY:AtoZ English
@@ -1747,7 +1937,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6aacf6d486a0b208ae21f92b1e0c88c85db4d4c2@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270116T090000
 DTEND:20270116T160000
 SUMMARY:Samariterkurse «Notfälle bei KleinkindernPLUS»
@@ -1756,8 +1946,55 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:691238e266b0177c3a8274fceb0322534b47d2b1@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270116T160100
+SUMMARY:Kafi Plus Kasperli-Theater im Januar
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kasperli-theater-cece-januar
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kasperli-theater-cece-januar
+END:VEVENT
+BEGIN:VEVENT
+UID:14dfd4da058b34be6a124d90c4ed6ebeb87578c4@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270116T160100
+SUMMARY:Kinderbetreuung am Abend am 16. Januar 2027
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-jan2-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-jan2-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a9130a919abecfe764b64ecf8c9ead774bef5e@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270117T143000
+DTEND:20270117T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:05cf58e1cef41eccaf69af49c245d5a3c467b8d9@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270117T143000
+DTEND:20270117T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:74bd6e29fded88c69b78e4c7f5e422637e53983f@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270118T000000
+SUMMARY:Bücherwurm
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/buecherwurm
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/buecherwurm
+END:VEVENT
+BEGIN:VEVENT
 UID:0f902ab27ab8f85ddb20f92ebef31730aab560d3@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T082000
 DTEND:20270118T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1767,7 +2004,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d29e9dbedbbd94219ac92c2ade8b3e5b4d1ccbcb@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T090000
 DTEND:20270118T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1777,7 +2014,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:de2a2099a100e9c8566ff9754a8c4445d610638b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T090000
 DTEND:20270118T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1787,7 +2024,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8aa1e9226e31346eea508f5bbcc3ad884442c76@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T101000
 DTEND:20270118T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -1797,7 +2034,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:79ba452f60c0a05b2f8fff9eafdb20ad2528ee95@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T130000
 DTEND:20270118T140000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -1807,7 +2044,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec949ebcb39dee62ac76e04dcb5710ce3bf4e6a8@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T133000
 DTEND:20270118T163000
 SUMMARY:Playgroup «Sanrays»
@@ -1817,7 +2054,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:70f6efae63cc0d39e0a877413085540a0f600a65@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T140000
 DTEND:20270118T170000
 SUMMARY:Mütter- und Väterberatung
@@ -1827,7 +2064,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:bec47c3d6ffce97fa4aef72d18aaa6e88f2a010f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T140000
 DTEND:20270118T160000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1837,7 +2074,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:72a6bb44c1abf4e2d9f55e964af9c1d17d8ccfc6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T141500
 DTEND:20270118T151500
 SUMMARY:Pilates Mattentraining mit Baby-/Kinderbetreuung
@@ -1847,7 +2084,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:028d0fc1587152739cbb789d1d4a74a07322373f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T150000
 DTEND:20270118T163000
 SUMMARY:Kinderbrocki
@@ -1857,7 +2094,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c8161323cb32f230b300e1f2828ffc19b471b796@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T150000
 DTEND:20270118T170000
 SUMMARY:Treffpunktcafé
@@ -1867,7 +2104,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:bfe311602ef7d075c33a29d6beac66921f9cff6f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T153000
 DTEND:20270118T163000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -1877,7 +2114,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:dd456b7e94485b245be103f89f52fdbcac6152fb@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270118T170000
 DTEND:20270118T180000
 SUMMARY:Playgroup «Sanrays»
@@ -1887,7 +2124,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e5bc6e232d7a99d556b467398bd6551e08f4b5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T090000
 DTEND:20270119T095000
 SUMMARY:Eltern-Kind-Turnen
@@ -1897,7 +2134,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:63d5bcd0b2278682bae3ed711e026ceec5d57c87@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T090000
 DTEND:20270119T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1907,7 +2144,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dcd7733ab3406af0957f0c0f9b1503d031f3776@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T090000
 DTEND:20270119T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -1917,7 +2154,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b14cb7466405ddfbf9ad0f929a10976d0e2fa350@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T092000
 DTEND:20270119T112000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1927,7 +2164,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:34af330c20d550f3b855964a382034b0b50e4ee3@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T101000
 DTEND:20270119T110000
 SUMMARY:Eltern-Kind-Turnen
@@ -1936,8 +2173,18 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:87f7391c17ac0a624123a6e6e898c3c6b3ae0037@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270119T103000
+DTEND:20270119T123000
+SUMMARY:Reunión de Lactancia en Español
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/reunion-de-lactancia-en-espanol
+URL:https://zentrumelch.ch/angebote-accu/detail/reunion-de-lactancia-en-espanol
+END:VEVENT
+BEGIN:VEVENT
 UID:38bcbbb6d0217b59ba1933fa2cc98891c8dd0b4a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T140000
 DTEND:20270119T170000
 SUMMARY:Kindercoiffeuse
@@ -1947,7 +2194,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7d7f4b36c1c0de8dd518120aed8eb2342163bc36@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T140000
 DTEND:20270119T153000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -1957,7 +2204,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9554a184dab95d9a238d9e73e2f7d43d895a1b6b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T150000
 DTEND:20270119T170000
 SUMMARY:Treffpunktcafé
@@ -1967,7 +2214,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8795bea76c763a134b6b137806e45f40832768b7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T151500
 DTEND:20270119T164500
 SUMMARY:Krabbelgruppe "Karussell"
@@ -1977,7 +2224,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a063e0e10bb316bf6b15cd90539554d8d0f4d384@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T180000
 DTEND:20270119T190000
 SUMMARY:Aerobic für Frauen
@@ -1987,7 +2234,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e1649de808ecb940f2bfddeff88ea87801942d4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270119T193000
 DTEND:20270119T213000
 SUMMARY:Elternkurs: mit Gelassenheit erziehen (nach STEP)
@@ -1997,7 +2244,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffbc84c0443427bb597d532b519a6ba764123ee5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T082000
 DTEND:20270120T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2007,7 +2254,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:4ea7c96e7081d770a54b79ce87e122859ec8e960@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T090000
 DTEND:20270120T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2017,7 +2264,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7f7e71ed6ac8d87195941418e11ffce387aa0f28@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T090000
 DTEND:20270120T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2027,7 +2274,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:170af9ef1c2e2190d3170228efe109c329ed70d0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T093000
 DTEND:20270120T101500
 SUMMARY:Music Together
@@ -2037,7 +2284,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a9546e54e28b814dd4e6095b661a62cc107338bd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T101000
 DTEND:20270120T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2047,7 +2294,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0afe20287841110fb5806934fe8d3ad072427785@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T140000
 DTEND:20270120T170000
 SUMMARY:Mütter- und Väterberatung
@@ -2057,7 +2304,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a3589a1c34c6df97b676078fb4ed6b2844959d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T140000
 DTEND:20270120T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -2067,7 +2314,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a92ce1fb4ac1a508fcd973fb6cfaf8d271a35f84@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T150000
 DTEND:20270120T163000
 SUMMARY:Kinderbrocki
@@ -2077,7 +2324,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:516b28025baf47e4e3586bb3320b18892f96a88e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T150000
 DTEND:20270120T170000
 SUMMARY:Treffpunktcafé
@@ -2087,7 +2334,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:420e0ad9ef269d1c63a25e10249606d032ac163d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270120T153000
 DTEND:20270120T170000
 SUMMARY:Schenk mir eine Geschichte Portugiesisch
@@ -2096,8 +2343,35 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:6c37443520f22f2e794bbdc5f6bda28b0005dbf3@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270120T200100
+SUMMARY:Kasperli-Theater im Januar
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kasperli-theater-jan-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kasperli-theater-jan-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:18380dac291462a5187dc14ffae4915186f62285@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270120T200100
+SUMMARY:Mini-Labor: Farben
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/mini-labor-farben
+URL:https://zentrumelch.ch/angebote-accu/detail/mini-labor-farben
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd041bdf9c3eb3a1d6aa2e1e6a46266146062c0@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270120T200100
+SUMMARY:Vogelfutter-Spender basteln
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/basteln-frieden
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/basteln-frieden
+END:VEVENT
+BEGIN:VEVENT
 UID:f07370df424e673e517ff963cc6b6abeac50840c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T090000
 DTEND:20270121T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2107,7 +2381,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:de0d260cf2085c3c24841f7b5d014ec5f62c3854@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T090000
 DTEND:20270121T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2117,7 +2391,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:64cd167bb38de8504e89a83b66d6fce3dced5545@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T092000
 DTEND:20270121T102000
 SUMMARY:Babys entdecken die Welt
@@ -2127,7 +2401,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6e29ff6eecdd803ea19dbaf7ab963c8ef7e50c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T092000
 DTEND:20270121T101000
 SUMMARY:Eltern-Kind-Singen
@@ -2137,7 +2411,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b8ae1e829b7d4f422d79138ec3e7a39e69b3ee0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T093000
 DTEND:20270121T113000
 SUMMARY:Russische Gruppe «Umka»
@@ -2147,7 +2421,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec3d9fc46cb5abf6ec1ab24ad37b2e5a3f43cd5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T100000
 DTEND:20270121T110000
 SUMMARY:Babys entdecken die Welt
@@ -2157,7 +2431,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:36bc18a8a1381c887a299cbe65bdd45b48189bc8@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T103000
 DTEND:20270121T112000
 SUMMARY:Eltern-Kind-Singen
@@ -2167,7 +2441,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:40a036c34cffb55f5b751e9e9521229d904092ae@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T140000
 DTEND:20270121T170000
 SUMMARY:Flickservice
@@ -2177,7 +2451,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:333c8809967f83effe18fb12e2c576f5639d3ef0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T140000
 DTEND:20270121T170000
 SUMMARY:Kinderhütedienst
@@ -2187,7 +2461,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a90897de82db8489bbe67ddbcc8739d590416779@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T140000
 DTEND:20270121T170000
 SUMMARY:Näh- und Flickatelier
@@ -2197,7 +2471,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:702f0a167294996ee3bf77f361ee49eef1bc525a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T150000
 DTEND:20270121T183000
 SUMMARY:Mütter- und Väterberatung
@@ -2207,7 +2481,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:82629761a8125ce195f2b0e592d2f22a5c849866@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T150000
 DTEND:20270121T170000
 SUMMARY:Treffpunktcafé
@@ -2217,7 +2491,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:07ca69c98e4b279c3963ae3530a15cb55ed54d01@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270121T160000
 DTEND:20270121T173000
 SUMMARY:Russische Gruppe «Umka»
@@ -2227,7 +2501,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:445df7acdffaed0d8548e06d47391a3809828fec@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T083000
 DTEND:20270122T113000
 SUMMARY:Mütter- und Väterberatung
@@ -2237,7 +2511,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:33080c8dc450610de8726941646cc99948ea67a9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T090000
 DTEND:20270122T110000
 SUMMARY:Handarbeits-Treff
@@ -2247,7 +2521,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7588d0c96a1f6bb839e44d1982c75490013470b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T090000
 DTEND:20270122T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2257,7 +2531,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:eadf246bfa9544801272d284485035942fc2fa6d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T090000
 DTEND:20270122T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2267,7 +2541,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7eb9949357d7ff363ba6bb8b8bc94799be0b2226@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T140000
 DTEND:20270122T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -2277,7 +2551,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a24322a5f22b7f8d0a0b5878a96b4b5ee7b52ddd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270122T150000
 DTEND:20270122T170000
 SUMMARY:Treffpunktcafé
@@ -2286,8 +2560,27 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:fc62ebf6916fd83e7409b1fb7e38cf9725c9d63a@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270122T170000
+SUMMARY:Kinderbetreuung am Abend am 22. Januar 2027
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kibe-abend-jan2-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kibe-abend-jan2-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:ff4d416dff9cdd9383ca37455acece07456680d6@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270123T083000
+DTEND:20270123T113000
+SUMMARY:Öffnungszeiten Secondhandshop
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/oeffnungszeiten-secondhandshop
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/oeffnungszeiten-secondhandshop
+END:VEVENT
+BEGIN:VEVENT
 UID:5eb6a8f4559648e45060b39f7cfdd2480ce453b5@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270123T084500
 DTEND:20270123T124500
 SUMMARY:AtoZ English
@@ -2296,8 +2589,28 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:3de14d18b2036574dd2ac63afc1959cf6c573d15@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270124T143000
+DTEND:20270124T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:63528fbe12910c6491776cf33a51f8333ff774d6@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270124T143000
+DTEND:20270124T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
 UID:5493a22de566daed72c0464b943927d97809d899@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T082000
 DTEND:20270125T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2307,7 +2620,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ecee6f03464f83cb3b2393502d88b9e67205a794@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T090000
 DTEND:20270125T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2317,7 +2630,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae68e700cb8b3254fe66870246889e80e7afd9f9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T090000
 DTEND:20270125T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2327,7 +2640,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:01630095684c324d9bdc57fc85f6b993b93f082a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T101000
 DTEND:20270125T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2337,7 +2650,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:05ef0d26b1a83f8c196c2e26a83effcfa8cc3ab0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T130000
 DTEND:20270125T140000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -2347,7 +2660,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5e0500bc2fd28513ca0ec0fc67c15666129624d4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T133000
 DTEND:20270125T163000
 SUMMARY:Playgroup «Sanrays»
@@ -2357,7 +2670,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfdef445c09224a5c4be38de047315549397542@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T140000
 DTEND:20270125T170000
 SUMMARY:Mütter- und Väterberatung
@@ -2367,7 +2680,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f86000c432d318cd825ed3ba351101e0d706fca6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T140000
 DTEND:20270125T160000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -2377,7 +2690,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ddbd275f63907fbfdfe3e92315f80a8c102fc617@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T141500
 DTEND:20270125T151500
 SUMMARY:Pilates Mattentraining mit Baby-/Kinderbetreuung
@@ -2387,7 +2700,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6c5c4a436063ac78cc92f7c8be71f45713dff9a2@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T150000
 DTEND:20270125T163000
 SUMMARY:Kinderbrocki
@@ -2397,7 +2710,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:4935f280fadda6efebc7bc6e95d42b35a0928338@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T150000
 DTEND:20270125T170000
 SUMMARY:Treffpunktcafé
@@ -2407,7 +2720,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:831635bea74096d680af4348070e56908f137879@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T153000
 DTEND:20270125T163000
 SUMMARY:Rückbildungs-Pilates – mit Babybetreuung
@@ -2417,7 +2730,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcc2410dc6f5a368ab0e5647ba716209c51fd54@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270125T170000
 DTEND:20270125T180000
 SUMMARY:Playgroup «Sanrays»
@@ -2427,7 +2740,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6422b02090f59244572b9089446a33535c068a1e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T090000
 DTEND:20270126T095000
 SUMMARY:Eltern-Kind-Turnen
@@ -2437,7 +2750,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a830f51422debd57e60fb6502ade889750cea828@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T090000
 DTEND:20270126T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2447,7 +2760,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:3005201b883969d018a553fe337bd41fc0cde9fe@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T090000
 DTEND:20270126T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2457,7 +2770,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd4e73dac459b987d89b8c53311a157e227bdd9b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T092000
 DTEND:20270126T112000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -2467,7 +2780,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:42aa869cdf1cdd3c6875b632495acc215b961ec7@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T101000
 DTEND:20270126T110000
 SUMMARY:Eltern-Kind-Turnen
@@ -2477,7 +2790,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1d4f5c4abe69af5135f42dd29bc7f3ce438e04@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T140000
 DTEND:20270126T153000
 SUMMARY:Spiel- und Lerngruppe «Mischutka»
@@ -2487,7 +2800,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc1b40d791ad990581f055d71ef706a7d596c04c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T150000
 DTEND:20270126T170000
 SUMMARY:Treffpunktcafé
@@ -2497,7 +2810,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a28f16a08f4c6ce5dc7fc0d40c525e72c888eef4@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T151500
 DTEND:20270126T164500
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2507,7 +2820,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1573114d7eea08e22a35a5cbe87e17a4120c5c4e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T173000
 DTEND:20270126T183000
 SUMMARY:Aerobic Kids
@@ -2517,7 +2830,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad76a38487efbdbe584c59a5d4b4ad1ece3f4144@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270126T193000
 DTEND:20270126T213000
 SUMMARY:Elternkurs: mit Gelassenheit erziehen (nach STEP)
@@ -2527,7 +2840,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6209a9c16672f1a66957f0ce7d28428533faa5ef@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T082000
 DTEND:20270127T095000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2537,7 +2850,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7364644e18c52b75b89233ca68e7fad86cae63f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T090000
 DTEND:20270127T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2547,7 +2860,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8219d7950d553aec37858facf8bfdd306ea3446@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T090000
 DTEND:20270127T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2557,7 +2870,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d558ca31e1d2a8d35c386b33b9be28416dea84b6@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T093000
 DTEND:20270127T101500
 SUMMARY:Music Together
@@ -2567,7 +2880,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1c79b214dc92f489a5fcf2f00fbb606059fa7b3e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T101000
 DTEND:20270127T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
@@ -2577,7 +2890,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2f68ebd59d802e54531ae80bb3222b8097f89c@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T140000
 DTEND:20270127T170000
 SUMMARY:Mütter- und Väterberatung
@@ -2587,7 +2900,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:50670cec3c78060e7d8d91bb5bb4bd44d04d4c98@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T140000
 DTEND:20270127T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -2597,7 +2910,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c597a9aca8ed1197e61ab84ae745d1ec8af08f0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T150000
 DTEND:20270127T163000
 SUMMARY:Kinderbrocki
@@ -2607,7 +2920,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:6e4edbdc85f237272543ea4bc43887817613b4ea@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T150000
 DTEND:20270127T170000
 SUMMARY:Treffpunktcafé
@@ -2617,7 +2930,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:22f5aa5f2f6111ca6c78db806de61f73c166c93f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T153000
 DTEND:20270127T170000
 SUMMARY:Schenk mir eine Geschichte Ukrainisch
@@ -2627,7 +2940,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8fd87131f356cd4f3ea66b7560b9939fb2ee4a87@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T190000
 DTEND:20270127T210000
 SUMMARY:Beratungstreff für getrenntlebende Eltern
@@ -2637,7 +2950,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e2ca045f44eb84b739c3e45fe60248a9557c32b0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270127T190000
 DTEND:20270127T210000
 SUMMARY:Grosse Gefühle\, starke Verbindung
@@ -2647,7 +2960,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:abc9d171ac085e3c846c2cedffb3e2b6e05efe7f@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T090000
 DTEND:20270128T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2657,7 +2970,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:50fa4ba60fce2ac26d9ae9d3eb54d552961f082b@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T090000
 DTEND:20270128T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2667,7 +2980,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e8e0eaf891612f8d6b026f939cd283c45ede3d53@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T092000
 DTEND:20270128T102000
 SUMMARY:Babys entdecken die Welt
@@ -2677,7 +2990,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:cdd7839bd1a084e88e65381d8dba21cbbf566949@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T092000
 DTEND:20270128T101000
 SUMMARY:Eltern-Kind-Singen
@@ -2687,7 +3000,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:278ccb2dbbfe05d8c09d7c68c5afd53868714889@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T093000
 DTEND:20270128T113000
 SUMMARY:Russische Gruppe «Umka»
@@ -2697,7 +3010,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:14875a36c274304f95cd56b4a069022432baf878@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T100000
 DTEND:20270128T110000
 SUMMARY:Babys entdecken die Welt
@@ -2707,7 +3020,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0947097161516618cef19fcbece643d2ce0b4968@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T103000
 DTEND:20270128T112000
 SUMMARY:Eltern-Kind-Singen
@@ -2717,7 +3030,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f35d375ce1d10e2bd62ccb291d5ac228a0b06867@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T140000
 DTEND:20270128T170000
 SUMMARY:Flickservice
@@ -2727,7 +3040,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:11975c26ee37c564b90417efcb7649b2d73903f0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T140000
 DTEND:20270128T170000
 SUMMARY:Kinderhütedienst
@@ -2737,7 +3050,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca6715307c95a5ae863785fc34262421c92e0d9@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T140000
 DTEND:20270128T170000
 SUMMARY:Näh- und Flickatelier
@@ -2747,7 +3060,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b427ec7087a3b13f8a70715f14274a16b3df48d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T150000
 DTEND:20270128T183000
 SUMMARY:Mütter- und Väterberatung
@@ -2757,7 +3070,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d49ac9bc94a616bd0fdef4b5641e8276124290@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T150000
 DTEND:20270128T170000
 SUMMARY:Treffpunktcafé
@@ -2767,7 +3080,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:851ff2302a4d263ec50a0bb582c00277754b656a@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T160000
 DTEND:20270128T173000
 SUMMARY:Russische Gruppe «Umka»
@@ -2777,7 +3090,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:28c063f5ba15bdc6354d298e32bd8c7e55a46fc0@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270128T173000
 DTEND:20270128T193000
 SUMMARY:Lerntreff Baden
@@ -2787,7 +3100,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:c41462ddf98796a0cc9a1318c67b2f046e8ee9bc@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T083000
 DTEND:20270129T113000
 SUMMARY:Mütter- und Väterberatung
@@ -2797,7 +3110,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:69b46b55b2e9d3c9f4155fa02122fd2ee869d318@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T090000
 DTEND:20270129T110000
 SUMMARY:Frauentreff
@@ -2807,7 +3120,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba7d71064c6bd36621089a71c0460031e5debe1@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T090000
 DTEND:20270129T110000
 SUMMARY:Krabbelgruppe "Karussell"
@@ -2817,7 +3130,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:f897bdb370811df7cf9f16953c638120c61c4d8d@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T090000
 DTEND:20270129T170000
 SUMMARY:Raum zum Arbeiten und Lernen
@@ -2827,7 +3140,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d4355a795028fe7af37994907e5a65005516521@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T093000
 DTEND:20270129T110000
 SUMMARY:Fasnachts-Basteln
@@ -2836,8 +3149,18 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:16072e22c34b1667d524962f45fd196ec7cfff1b@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270129T093000
+DTEND:20270129T110000
+SUMMARY:Femmes-Tisch in russischer Sprache
+LOCATION:Zentrum ELCH Krokodil
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Krokodil | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/femmes-tisch-in-russischer-sprache
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/krokodil/angebote/detail/femmes-tisch-in-russischer-sprache
+END:VEVENT
+BEGIN:VEVENT
 UID:21fb13224591868d9ccb13467d3f85ffcc0ccc2e@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T140000
 DTEND:20270129T180000
 SUMMARY:Russische Gruppe «Umka»
@@ -2847,7 +3170,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:5697c59e5736ca480fd5e6cdb5a4ea002c74a9df@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T140000
 DTEND:20270129T153000
 SUMMARY:Schenk mir eine Geschichte Spanisch
@@ -2857,7 +3180,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:47e2f79834ab13d4faa11d559a35b8bfc34ef5dd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270129T150000
 DTEND:20270129T170000
 SUMMARY:Treffpunktcafé
@@ -2867,7 +3190,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:192397b9dd43b9877e984f21457c6747dd914eed@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270130T084500
 DTEND:20270130T124500
 SUMMARY:AtoZ English
@@ -2877,7 +3200,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:0eb569e51b6e73763eca82ff47a0fe6956000ecb@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270130T090000
 DTEND:20270130T110000
 SUMMARY:Väter-Kinder-Frühstück
@@ -2887,7 +3210,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:237787e79eeadbe5ea890defa5ba236934a1f1fd@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270130T100000
 DTEND:20270130T104500
 SUMMARY:Eltern-Kind Bewegung & Tanz
@@ -2897,7 +3220,7 @@ URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
 UID:a980f48d45f76efa5a720b2567b849844e327850@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270130T110000
 DTEND:20270130T114500
 SUMMARY:Eltern-Kind Bewegung & Tanz
@@ -2906,13 +3229,354 @@ DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://w
 URL:https://www.karussell-baden.ch/angebote/jahresprogramm/
 END:VEVENT
 BEGIN:VEVENT
+UID:3b86d08fa483a5ae557b6b7ae3b6a580de1986e4@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270131T143000
+DTEND:20270131T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:949dff705b9cf19c1bc36e47786b6e98f2822c95@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270131T143000
+DTEND:20270131T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:94fc44739245ca7a9afeae7051408013923d6188@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270201T010200
+SUMMARY:Kafi Plus Geschichtenzeit im Februar
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/geschichtenzeit-feb-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/geschichtenzeit-feb-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:983a06e241107a18885c3fe6d772bdb4bb2f2726@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270203T030200
+SUMMARY:Kinder-Atelier: Masken
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kinder-atelier-frieden
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kinder-atelier-frieden
+END:VEVENT
+BEGIN:VEVENT
+UID:4e8ec3aefe8b94adf0a9c80aa3b9ed94c9a5f1e8@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270205T050200
+SUMMARY:Kinderbetreuung am Abend am 5. Februar 2027
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-februar-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-februar-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:a09469461c38a940197b66c57064c3a10f630188@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270205T170000
+SUMMARY:Kinderbetreuung am Abend am 5. Februar 2027
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kibe-abend-feb-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kibe-abend-feb-accu
+END:VEVENT
+BEGIN:VEVENT
 UID:a9240200e05aef4257efe3500ba3c1972d4d86ee@family-events
-DTSTAMP:20270101T125232Z
+DTSTAMP:20270102T113435Z
 DTSTART:20270206T101000
 DTEND:20270206T114000
 SUMMARY:Frauen-Deutschkurs mit Kinderbetreuung
 LOCATION:Karussell Familienzentrum Region Baden
 DESCRIPTION:Quelle: Karussell Baden | Zentrum: Karussell Baden | Link: https://www.karussell-baden.ch/angebote/event/111/frauen-deutschkurs-mit-kinderbetreuung/
 URL:https://www.karussell-baden.ch/angebote/event/111/frauen-deutschkurs-mit-kinderbetreuung/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1410187afebc0d9f892ccbd6aa8c6fe5fa9eff3@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270207T143000
+DTEND:20270207T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:c4eac700c9fa2dc6e2f5fef4c51e994fa2f06a46@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270207T143000
+DTEND:20270207T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:9074de47a6dcb34dd0c981e5ca33290ce6ebe941@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270210T100200
+SUMMARY:Fasnachtsparty
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kinderfasnacht
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kinderfasnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:9059b87bd6679c970b9a63285a6956589e0ca09d@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270210T100200
+SUMMARY:Fasnachtsparty
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderfasnacht-1
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderfasnacht-1
+END:VEVENT
+BEGIN:VEVENT
+UID:cb5246242ae11ad660ca9dc14924f9226d69b56c@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270210T100200
+SUMMARY:Kafi Plus Fasnacht
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/fasnacht-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/fasnacht-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:2a9cb4f98d448c2a0070b8412afd72d161f4c29d@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270212T120200
+SUMMARY:Fasnachtsparty im Kafi Plus
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kafi-plus-fasnacht
+URL:https://zentrumelch.ch/angebote-accu/detail/kafi-plus-fasnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:c020998046236f092d1cf394b0a69e455e053930@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270213T130200
+SUMMARY:Kinderbetreuung am Abend am 13. Februar 2027
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-feb-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-feb-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:6e6c232c3c7f913f486496745caa90c761d52bb6@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270214T143000
+DTEND:20270214T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:70a2c9234fba5af23da71d2b989ce54383af0bc5@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270214T143000
+DTEND:20270214T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:57fa6b6e9a69b305f23f65ca79dc0f4c15863f9d@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270215T133000
+DTEND:20270215T153000
+SUMMARY:Anlaufstelle Wohnungssuche von Caritas Zürich
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/anlaufstelle-wohnungssuche-von-caritas-zuerich
+URL:https://zentrumelch.ch/angebote-accu/detail/anlaufstelle-wohnungssuche-von-caritas-zuerich
+END:VEVENT
+BEGIN:VEVENT
+UID:1df7e94f7d0a33a144bda9eb8cc30ae3d4cd561f@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270221T143000
+DTEND:20270221T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:1321b6403cd7b9874e63382aba3aaf8143e44f58@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270226T083000
+DTEND:20270226T113000
+SUMMARY:Kinderbetreuung in den Sportferien
+LOCATION:Zentrum ELCH Frieden
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Frieden | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kibe-sportferien-frieden
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/frieden/angebote/detail/kibe-sportferien-frieden
+END:VEVENT
+BEGIN:VEVENT
+UID:7d709194d388f36efe7a8747707263dd31fecf95@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270302T093000
+DTEND:20270302T110000
+SUMMARY:PEKiP® für dich und dein Kind (Start im Frühling)
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/pekip-fruehling-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/pekip-fruehling-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:410fbce4fe713f0e6361c1bf4bb8143998ac1873@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270305T170000
+SUMMARY:Kinderbetreuung am Abend am 5. März 2027
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kibe-abend-mrz-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kibe-abend-mrz-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:cef2c458583a702c73735b03a9dd33969cb49d92@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270307T143000
+DTEND:20270307T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:849f2a72a86e99e41cdb83327163399acd216a99@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270307T143000
+DTEND:20270307T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:51b8567e27adb279bde6e2e2eadc8ef2dfe571cd@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270310T100300
+SUMMARY:Kasperli-Theater im März
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kasperli-theater-mrz-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kasperli-theater-mrz-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:9100bcb7c84bc36a2a30a7fb82671250f5fecf32@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270313T130300
+SUMMARY:Kinderbetreuung am Abend am 13. März 2027
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-mrz-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/kibe-abend-mrz-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:b8a0070dd88f086a071dc0ead1b5d0b40133762c@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270314T143000
+DTEND:20270314T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:4a85e2ae5620da480cf446dff5b949ae1d948f9f@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270314T143000
+DTEND:20270314T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:83c80b4c2737c4b5118feaa86f454dd36e484384@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270317T170300
+SUMMARY:Kinderbetreuung am Abend am 17. März 2027
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-mrz-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-mrz-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:6dbc7059bc0d5a386079476d394a294661005a2c@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270319T170000
+SUMMARY:Kinderbetreuung am Abend am 19. März 2027
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/kibe-abend-mrz2-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/kibe-abend-mrz2-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:6419b8372ccc8c4e052b2f89ded2e292b639ebef@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270321T143000
+DTEND:20270321T170000
+SUMMARY:Min­i­Move Kap­peli
+LOCATION:Schule Kappeli Primar\, Badenerstrasse 618\, 8048 Zürich\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Kappeli | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-kappeli
+END:VEVENT
+BEGIN:VEVENT
+UID:d54c3b61c1a73774ad670c1476633075e342df2c@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270321T143000
+DTEND:20270321T170000
+SUMMARY:Min­i­Move Schlieren
+LOCATION:Schule Reitmen\, Badenerstrasse 82\, Schlieren\, Schweiz
+DESCRIPTION:Quelle: IdéeSport | Zentrum: MiniMove Schlieren | Link: https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+URL:https://www.ideesport.ch/de/angebot/minimove/minimove-schlieren
+END:VEVENT
+BEGIN:VEVENT
+UID:853b17061e4c20fb00a57cda948fad12938714ab@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270407T070400
+SUMMARY:Kafi Plus Frühlingsbasteln
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/fruehlingsbasteln-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/fruehlingsbasteln-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:c8cdea7b49fd4d64b1941e78fac3779b3caa26ee@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270421T210400
+SUMMARY:Kafi Plus Muttertagsbasteln
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/muttertagsbasteln-cece
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/muttertagsbasteln-cece
+END:VEVENT
+BEGIN:VEVENT
+UID:e59e4f9e250d6ecbf123898ab655ffd572d426c0@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270421T210400
+SUMMARY:Kinderbetreuung am Abend am 21. April 2027
+LOCATION:Zentrum ELCH Regensbergstrasse
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Regensbergstrasse | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-april-reg
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/regensbergstrasse/angebote/detail/kinderbetreuung-abend-april-reg
+END:VEVENT
+BEGIN:VEVENT
+UID:3df4a894736630df23164b41935fef1d609002b2@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270511T093000
+DTEND:20270511T110000
+SUMMARY:PEKiP® für dich und dein Kind (Start im Sommer)
+LOCATION:Zentrum ELCH Accu
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH Accu | Link: https://zentrumelch.ch/angebote-accu/detail/pekip-sommer-accu
+URL:https://zentrumelch.ch/angebote-accu/detail/pekip-sommer-accu
+END:VEVENT
+BEGIN:VEVENT
+UID:675f8d5d10305baaba5fafe20fe426dc13511ec1@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270603T030600
+SUMMARY:Elternbildungsreihe 1
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/elternbildungsreihe-1-rituale-sicherheit-oder-langeweile
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/elternbildungsreihe-1-rituale-sicherheit-oder-langeweile
+END:VEVENT
+BEGIN:VEVENT
+UID:7fdc209cd8fa99153a5686a6c73570f15ff32562@family-events
+DTSTAMP:20270102T113435Z
+DTSTART:20270610T100600
+SUMMARY:Elternbildungsreihe 2
+LOCATION:Zentrum ELCH CeCe-Areal
+DESCRIPTION:Quelle: Zentrum ELCH | Zentrum: ELCH CeCe-Areal | Link: https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/elternbildungsreihe-2-lernen-ist-ein-kinderspiel
+URL:https://zentrumelch.ch/familienzentren-zuerich-elch/cece-areal/angebote/detail/elternbildungsreihe-2-lernen-ist-ein-kinderspiel
 END:VEVENT
 END:VCALENDAR
